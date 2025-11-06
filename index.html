@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <!-- Page Navigation Dots -->
+    <div class="page-nav">
+        <a href="#home" class="nav-dot active" data-tooltip="Home"></a>
+        <a href="#about" class="nav-dot" data-tooltip="About"></a>
+        <a href="#projects" class="nav-dot" data-tooltip="Projects"></a>
+        <a href="#contact" class="nav-dot" data-tooltip="Contact"></a>
+    </div>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/201022094608" target="_blank" class="whatsapp-btn" title="Chat on WhatsApp">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-5.012 1.346 1.347-5.006-0.329-0.525c-1.335-2.17-2.036-4.652-2.036-7.188 0-7.516 6.114-13.632 13.632-13.632s13.632 6.116 13.632 13.632-6.114 13.632-13.632 13.632zM21.472 18.436c-0.366-0.183-2.168-1.070-2.504-1.193-0.336-0.122-0.581-0.183-0.826 0.183s-0.947 1.193-1.161 1.438c-0.213 0.244-0.427 0.275-0.793 0.092-0.366-0.183-1.546-0.571-2.944-1.817-1.088-0.973-1.823-2.174-2.036-2.54-0.214-0.366-0.023-0.564 0.161-0.746 0.165-0.164 0.366-0.427 0.549-0.641 0.183-0.213 0.244-0.366 0.366-0.61 0.122-0.244 0.061-0.458-0.031-0.641-0.092-0.183-0.826-1.989-1.131-2.723-0.297-0.714-0.6-0.617-0.826-0.629-0.214-0.011-0.458-0.014-0.702-0.014s-0.641 0.092-0.977 0.458c-0.336 0.366-1.283 1.254-1.283 3.060s1.314 3.549 1.497 3.793c0.183 0.244 2.579 3.936 6.251 5.521 0.873 0.378 1.555 0.603 2.086 0.772 0.878 0.279 1.677 0.24 2.308 0.145 0.704-0.105 2.168-0.886 2.473-1.741 0.305-0.856 0.305-1.589 0.214-1.741-0.092-0.153-0.336-0.245-0.702-0.428z"/>
+        </svg>
+    </a>
+
+    <aside class="sidebar" id="sidebar">
+        <img src="images/me.jpg" class="profile-img" alt="Profile Image">
+
+        <div class="logo-text">Rahma Khaled</div>
+        <p class="subtitle">Frontend Developer</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="social-sidebar">
+            <a href="#" class="social-icon" title="GitHub">G</a>
+            <a href="#" class="social-icon" title="LinkedIn">L</a>
+            <a href="#" class="social-icon" title="Twitter">T</a>
+        </div>
+    </aside>
+
+    <div class="main-content">
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Hello, I'm <span class="highlight">Rahma Khaled</span></h1>
+                    <p>Frontend Developer specialized in creating amazing web experiences</p>
+                    <a href="#projects" class="cta-button">View My Work</a>
+                    <a href="#" class="download-btn" id="downloadCvBtn">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title fade-in">About Me</h2>
+                <div class="row g-4">
+                    <div class="col-lg-6 fade-in">
+                        <p style="font-size: 1.2em; line-height: 1.8; color: #b8b8b8;">
+                            I'm a passionate frontend developer who loves turning ideas into digital reality. I have experience building modern, responsive websites and web applications. I love challenges and always strive to learn new technologies.
+                        </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="row g-3">
+                            <div class="col-12 fade-in">
+                                <div class="skill">
+                                    <h3>💻 Development</h3>
+                                    <p>HTML5, CSS3, JavaScript, React, Vue.js</p>
+                                </div>
+                            </div>
+                            <div class="col-12 fade-in">
+                                <div class="skill">
+                                    <h3>🎨 Design</h3>
+                                    <p>UI/UX Design, Responsive Design, Animations</p>
+                                </div>
+                            </div>
+                            <div class="col-12 fade-in">
+                                <div class="skill">
+                                    <h3>🛠️ Tools</h3>
+                                    <p>Git, Webpack, Sass, Tailwind CSS</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title fade-in">My Projects</h2>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6 fade-in">
+                        <div class="project-card">
+                            <h3>E-Commerce Store</h3>
+                            <p>A complete online shopping platform with payment system and product management</p>
+                            <div class="tech-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Redux</span>
+                                <span class="tag">CSS3</span>
+                            </div>
+                            <a href="https://github.com/username/repo-name" target="_blank" class="repo-btn">View Repo</a>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-in">
+                        <div class="project-card">
+                            <h3>Analytics Dashboard</h3>
+                            <p>Interactive dashboard for displaying data and statistics visually</p>
+                            <div class="tech-tags">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">Chart.js</span>
+                                <span class="tag">Tailwind</span>
+                            </div>
+                            <a href="https://github.com/username/repo-name" target="_blank" class="repo-btn">View Repo</a>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-in">
+                        <div class="project-card">
+                            <h3>Task Manager App</h3>
+                            <p>Application for managing daily tasks with cloud synchronization</p>
+                            <div class="tech-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">Sass</span>
+                            </div>
+                            <a href="https://github.com/username/repo-name" target="_blank" class="repo-btn">View Repo</a>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-in">
+                        <div class="project-card">
+                            <h3>Corporate Website</h3>
+                            <p>Professional multi-page website for a digital services company</p>
+                            <div class="tech-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <a href="https://github.com/username/repo-name" target="_blank" class="repo-btn">View Repo</a>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-in">
+                        <div class="project-card">
+                            <h3>Weather App</h3>
+                            <p>Application to check weather conditions using API</p>
+                            <div class="tech-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">API</span>
+                                <span class="tag">CSS</span>
+                            </div>
+                            <a href="https://github.com/username/repo-name" target="_blank" class="repo-btn">View Repo</a>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 fade-in">
+                        <div class="project-card">
+                            <h3>Personal Blog</h3>
+                            <p>Modern blogging platform with comments and search system</p>
+                            <div class="tech-tags">
+                                <span class="tag">Next.js</span>
+                                <span class="tag">Markdown</span>
+                                <span class="tag">Tailwind</span>
+                            </div>
+                            <a href="https://github.com/username/repo-name" target="_blank" class="repo-btn">View Repo</a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <footer>
+            <p class="mb-0">© 2025 All Rights Reserved </p>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
